@@ -42,9 +42,7 @@ User Input → Similarity Search → Top-K Cases → LLM Adaptation → Final An
 ├── app.py
 ├── cbr_hplc.py
 ├── cases_hplc.py
-├── requirements.txt
-├── .env.example
-├── .gitignore
+├── .env
 └── screenshots/
 ```
 
@@ -53,7 +51,6 @@ User Input → Similarity Search → Top-K Cases → LLM Adaptation → Final An
 ## ⚙️ Setup
 
 ```bash
-pip install -r requirements.txt
 streamlit run app.py
 ```
 
