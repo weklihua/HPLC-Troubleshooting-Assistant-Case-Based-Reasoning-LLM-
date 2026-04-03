@@ -11,11 +11,12 @@ An AI-powered HPLC troubleshooting assistant that combines **case-based reasonin
 
 ## 🚀 Demo
 
-### 🧠 LLM Recommendation
-![LLM Recommendation](./screenshots/llm-recommendation.png)
+### 🧠 Homepage
+![LLM Recommendation](./screenshots/home.png)
 
-### 🔍 Case Retrieval Interface
+### 🔍 Case Retrieval Interface and LLM Recommendation
 ![CBR Interface](./screenshots/cbr-interface.png)
+![CBR Interface](./screenshots/llm-recommendation.png)
 
 ---
 
